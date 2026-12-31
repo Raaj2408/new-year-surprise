@@ -1,0 +1,974 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Happy New Year My Princess ❤️</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #17051f;
+  color: white;
+  font-family: Georgia, serif;
+  text-align: center;
+  overflow-x: hidden;
+}
+
+.page {
+  display: none;
+  min-height: 100vh;
+  padding: 50px 18px 80px;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(145deg, #17051f, #58143e, #210b30);
+}
+
+.page.active {
+  display: flex;
+  animation: appear 0.8s ease;
+}
+
+@keyframes appear {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+h1 {
+  font-size: clamp(35px, 8vw, 65px);
+  color: #ffc0da;
+  text-shadow: 0 0 25px #ff4081;
+}
+
+h2 {
+  font-size: clamp(27px, 6vw, 40px);
+  color: #ffc0da;
+}
+
+p {
+  font-size: 19px;
+  line-height: 1.9;
+  max-width: 720px;
+  margin: 25px auto;
+}
+
+button {
+  background: linear-gradient(45deg, #ff4081, #ff80ab);
+  color: white;
+  border: none;
+  border-radius: 35px;
+  padding: 16px 30px;
+  font-size: 18px;
+  cursor: pointer;
+  margin: 20px 10px;
+  box-shadow: 0 0 20px #ff408180;
+}
+
+button:hover {
+  background: #ff1464;
+}
+
+.gallery {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+  margin: 30px auto;
+  max-width: 1000px;
+}
+
+.gallery img {
+  width: min(250px, 75vw);
+  height: 320px;
+  object-fit: cover;
+  border: 8px solid white;
+  border-bottom-width: 30px;
+  border-radius: 5px;
+  box-shadow: 0 15px 35px #0008;
+}
+
+.gallery img:nth-child(odd) {
+  transform: rotate(-5deg);
+}
+
+.gallery img:nth-child(even) {
+  transform: rotate(5deg);
+}
+
+.letter {
+  display: none;
+  background: #fff0f5;
+  color: #702b4d;
+  padding: 30px 22px;
+  border-radius: 20px;
+  max-width: 750px;
+  width: 100%;
+  box-shadow: 0 15px 40px #0007;
+}
+
+.letter.open {
+  display: block;
+  animation: appear 0.8s ease;
+}
+
+#questionArea {
+  position: relative;
+  width: min(480px, 95vw);
+  height: 260px;
+  border: 1px solid #ffffff55;
+  border-radius: 20px;
+}
+
+#yesBtn, #noBtn {
+  position: absolute;
+  top: 90px;
+  margin: 0;
+}
+
+#yesBtn {
+  left: 8%;
+}
+
+#noBtn {
+  left: 60%;
+  background: #555;
+}
+
+.heart {
+  position: fixed;
+  bottom: -40px;
+  pointer-events: none;
+  animation: floatHeart 6s linear forwards;
+  z-index: 100;
+}
+
+@keyframes floatHeart {
+  to {
+    transform: translateY(-110vh) rotate(360deg);
+    opacity: 0;
+  }
+}
+
+.confetti {
+  position: fixed;
+  top: -20px;
+  width: 10px;
+  height: 15px;
+  pointer-events: none;
+  animation: fall 4s linear forwards;
+  z-index: 200;
+}
+
+@keyframes fall {
+  to {
+    transform: translateY(110vh) rotate(720deg);
+    opacity: 0;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- page 1 -->
+<section class="page active" id="page1">
+
+<h1>Happy New Year My Princess ❤️</h1>
+<h2>2027 💕</h2>
+
+<p>
+haiii babeeee cintakuuu! 🥹❤️<br><br>
+
+sebelum kamu mulai membuka kejutan kecil ini,
+aku mau kamu tahu sesuatu yang sangat penting.<br><br>
+
+kamu adalah salah satu hal paling indah
+yang pernah hadir dalam hidupku.<br><br>
+
+aku tidak pernah menyangka bahwa seseorang
+bisa menjadi begitu berarti hanya dengan
+kehadirannya, senyumannya, dan perhatian kecilnya.<br><br>
+
+tetapi sejak aku mengenal kamu,
+banyak hal sederhana dalam hidupku
+terasa jauh lebih indah daripada sebelumnya.<br><br>
+
+aku suka caramu membuatku tersenyum,
+bahkan ketika hariku sedang tidak berjalan dengan baik.<br><br>
+
+aku suka bagaimana percakapan sederhana denganmu
+bisa menjadi bagian paling menyenangkan dalam hariku.<br><br>
+
+dan aku suka kenyataan bahwa sekarang,
+ketika sesuatu yang indah terjadi,
+kamu adalah salah satu orang pertama
+yang mau aku ceritakan. ❤️<br><br>
+
+aku mungkin tidak selalu pandai
+menjelaskan semua perasaanku.<br><br>
+
+terkadang aku bingung harus mengatakan apa,
+karena ada begitu banyak hal
+yang mau aku sampaikan kepadamu.<br><br>
+
+jadi untuk menyambut tahun 2027,
+aku membuat sesuatu yang sederhana
+tetapi penuh dengan perasaan tulus untukmu.<br><br>
+
+semoga setiap halaman kecil ini
+bisa membuatmu tersenyum, babeee. 💕
+</p>
+
+<button onclick="nextPage(2)">
+open your surprise 💌
+</button>
+
+</section>
+
+<!-- page 2 -->
+<section class="page" id="page2">
+
+<h2>our beautiful beginning ❤️</h2>
+
+<div class="gallery">
+<img src="Photos/Photo 1.jpg" alt="memory 1">
+<img src="Photos/Photo 2.jpg" alt="memory 2">
+<img src="Photos/Photo 3.jpg" alt="memory 3">
+</div>
+
+<p>
+babeee, terkadang aku memikirkan
+bagaimana semuanya bisa dimulai. 🥹<br><br>
+
+dari percakapan kecil,
+dari senyuman sederhana,
+dan dari momen yang mungkin
+awalnya terlihat biasa saja.<br><br>
+
+siapa sangka semua hal kecil itu
+perlahan menjadi kenangan yang sangat berharga bagiku?<br><br>
+
+aku suka mengingat saat kita tertawa
+karena hal yang tidak penting,
+saling menggoda,
+atau hanya berbicara tentang sesuatu yang sederhana.<br><br>
+
+mungkin bagi orang lain,
+semua itu hanyalah momen biasa.<br><br>
+
+tetapi bagiku,
+setiap momen bersamamu memiliki
+tempat tersendiri di hatiku.<br><br>
+
+aku tidak membutuhkan kisah cinta
+yang selalu terlihat sempurna seperti dalam film.<br><br>
+
+aku hanya mau kisah kita sendiri,
+dengan semua tawa,
+cerita lucu,
+perhatian kecil,
+dan kenangan indah yang kita buat bersama.<br><br>
+
+aku mau kita terus membuat
+lebih banyak kenangan seperti ini.<br><br>
+
+aku mau suatu hari nanti
+kita melihat kembali foto kita
+dan tersenyum karena mengingat
+betapa indahnya momen tersebut.<br><br>
+
+terima kasih karena telah menjadi
+bagian dari cerita hidupku, babeee. ❤️
+</p>
+
+<button onclick="nextPage(3)">next ❤️</button>
+
+</section>
+
+<!-- page 3 -->
+<section class="page" id="page3">
+
+<h2>little moments big happiness 🌸</h2>
+
+<div class="gallery">
+<img src="Photos/Photo 4.jpg" alt="memory 4">
+<img src="Photos/Photo 5.jpg" alt="memory 5">
+</div>
+
+<p>
+babeee, kamu tahu tidak? 🥹💕<br><br>
+
+ada banyak hal kecil tentangmu
+yang mungkin tidak kamu sadari,
+tetapi selalu berhasil membuatku bahagia.<br><br>
+
+cara kamu berbicara,
+cara kamu tertawa,
+cara kamu menceritakan sesuatu,
+bahkan saat kamu sedikit kesal denganku.<br><br>
+
+semua itu adalah bagian dari dirimu
+yang membuatmu begitu istimewa di mataku.<br><br>
+
+terkadang aku tersenyum sendiri
+hanya karena mengingat percakapan kita.<br><br>
+
+terkadang aku melihat kembali kenangan kita
+dan merasa sangat bersyukur
+karena bisa mengenal seseorang sepertimu.<br><br>
+
+aku tahu bahwa setiap hari
+tidak akan selalu terasa mudah.<br><br>
+
+akan ada hari ketika kita lelah,
+sibuk, atau mungkin tidak memahami satu sama lain.<br><br>
+
+tetapi aku mau kita selalu berusaha
+untuk saling mendengarkan,
+saling memahami,
+dan memperlakukan satu sama lain dengan baik.<br><br>
+
+aku mau menjadi seseorang
+yang bisa mendengarkan ceritamu
+ketika kamu sedang bahagia maupun sedih.<br><br>
+
+karena bagiku,
+hubungan yang indah bukan tentang
+tidak pernah menghadapi masalah.<br><br>
+
+hubungan yang indah adalah tentang
+dua orang yang terus belajar
+untuk saling memahami dengan penuh kasih.<br><br>
+
+and babeee, i love you so much. ❤️
+</p>
+
+<button onclick="nextPage(4)">next surprise 💕</button>
+
+</section>
+
+<!-- page 4 -->
+<section class="page" id="page4">
+
+<h2>my favorite memories 🥹❤️</h2>
+
+<div class="gallery">
+<img src="Photos/Photo 6.jpg" alt="memory 6">
+<img src="Photos/Photo 7.jpg" alt="memory 7">
+<img src="Photos/Photo 8.jpg" alt="memory 8">
+</div>
+
+<p>
+babeee, lihatlah foto ini sebentar. ❤️<br><br>
+
+bagiku, ini bukan hanya sekumpulan gambar
+yang tersimpan di dalam galeri.<br><br>
+
+di balik setiap foto,
+ada sebuah cerita,
+ada tawa,
+ada perasaan,
+dan ada momen yang pernah kita lalui bersama.<br><br>
+
+setiap kali aku melihat kenangan seperti ini,
+aku kembali mengingat betapa berharganya
+waktu yang kita habiskan bersama.<br><br>
+
+kadang aku berharap
+waktu bisa berjalan sedikit lebih lambat
+ketika kita sedang menikmati momen yang indah.<br><br>
+
+bukan karena aku mau menghentikan hidup,
+tetapi karena aku mau menikmati
+kebahagiaan kecil itu sedikit lebih lama.<br><br>
+
+aku berharap suatu hari nanti,
+ketika kita melihat kembali foto ini,
+kita bisa tersenyum dan mengingat
+semua cerita indah di baliknya.<br><br>
+
+aku mau tahun 2027
+memberikan kita lebih banyak kesempatan
+untuk membuat kenangan baru.<br><br>
+
+lebih banyak tawa,
+lebih banyak cerita,
+lebih banyak foto,
+dan lebih banyak momen yang membuat kita bahagia.<br><br>
+
+karena kenangan bersamamu
+adalah sesuatu yang selalu mau aku simpan
+dengan baik di dalam hatiku. 💖
+</p>
+
+<button onclick="nextPage(5)">continue ❤️</button>
+
+</section>
+
+<!-- page 5 -->
+<section class="page" id="page5">
+
+<h2>you make my world beautiful 🌹</h2>
+
+<div class="gallery">
+<img src="Photos/Photo 9.jpg" alt="memory 9">
+<img src="Photos/Photo 10.jpg" alt="memory 10">
+</div>
+
+<p>
+babeeee cintakuuu! ❤️<br><br>
+
+pernahkah kamu berpikir
+betapa istimewanya dirimu bagiku?<br><br>
+
+aku tidak mencintaimu hanya karena
+senyummu yang manis
+atau karena momen menyenangkan kita.<br><br>
+
+aku mencintaimu karena kamu adalah dirimu sendiri.<br><br>
+
+dengan semua kelebihanmu,
+kebiasaan kecilmu,
+ceritamu,
+dan bahkan hal yang membuatmu
+merasa tidak sempurna.<br><br>
+
+kamu tidak harus selalu terlihat kuat di depanku.<br><br>
+
+kamu tidak harus selalu tersenyum
+atau berpura pura bahwa semuanya baik saja.<br><br>
+
+kalau suatu hari kamu merasa sedih,
+aku mau kamu tahu
+bahwa perasaanmu juga penting.<br><br>
+
+aku mau menjadi seseorang
+yang bisa mendengarkan ceritamu
+tanpa membuatmu merasa dihakimi.<br><br>
+
+aku mau merayakan keberhasilanmu,
+mendukung impianmu,
+dan mengingatkanmu betapa berharganya dirimu
+ketika kamu mulai meragukan diri sendiri.<br><br>
+
+karena kamu pantas mendapatkan
+cinta yang penuh perhatian,
+rasa hormat,
+dan kebahagiaan yang tulus.<br><br>
+
+jangan pernah lupa
+betapa berharganya dirimu, babeee.<br><br>
+
+i love you so much! ❤️
+</p>
+
+<button onclick="nextPage(6)">next 💖</button>
+
+</section>
+
+<!-- page 6 -->
+<section class="page" id="page6">
+
+<h2>our little love story 💕</h2>
+
+<div class="gallery">
+<img src="Photos/Photo 11.jpg" alt="memory 11">
+<img src="Photos/Photo 12.jpg" alt="memory 12">
+<img src="Photos/Photo 13.jpg" alt="memory 13">
+</div>
+
+<p>
+babeee, kalau aku memikirkan masa depan,
+ada begitu banyak hal yang belum aku ketahui.<br><br>
+
+aku tidak tahu seperti apa setiap hari
+yang akan kita jalani nanti.<br><br>
+
+aku tidak tahu kejutan apa
+yang akan dibawa oleh tahun 2027.<br><br>
+
+tetapi ada satu hal yang sangat aku harapkan.<br><br>
+
+aku mau kita terus membuat
+kenangan indah bersama. ❤️<br><br>
+
+aku mau kita masih bisa tertawa
+karena lelucon kecil yang hanya kita pahami.<br><br>
+
+aku mau kita masih bisa saling bercerita
+tentang hari yang menyenangkan
+maupun hari yang melelahkan.<br><br>
+
+aku mau kita terus belajar
+bagaimana cara mencintai
+dan memahami satu sama lain dengan lebih baik.<br><br>
+
+aku tidak mau menjanjikan
+bahwa semuanya akan selalu sempurna.<br><br>
+
+tetapi aku mau berusaha menjadi
+seseorang yang lebih baik,
+lebih sabar,
+dan lebih memahami perasaanmu.<br><br>
+
+jika suatu hari kita berbeda pendapat,
+aku berharap kita bisa menyelesaikannya
+dengan berbicara baik baik.<br><br>
+
+jika suatu hari kita menghadapi kesulitan,
+aku berharap kita bisa saling menguatkan.<br><br>
+
+dan ketika hari bahagia datang,
+aku mau kita menikmatinya
+dengan senyuman yang paling tulus.<br><br>
+
+karena bagiku,
+kisah cinta yang indah bukan hanya
+tentang bagaimana semuanya dimulai.<br><br>
+
+tetapi juga tentang bagaimana
+kita terus merawatnya setiap hari.<br><br>
+
+you're my favorite person, babeee. ❤️
+</p>
+
+<button onclick="nextPage(7)">something special 💌</button>
+
+</section>
+
+<!-- page 7 -->
+<section class="page" id="page7">
+
+<h2>a letter from my heart 💌</h2>
+
+<p>
+babeee, ada sesuatu yang mau aku katakan
+langsung dari hatiku. 🥹❤️
+</p>
+
+<button id="openLetterBtn" onclick="openLetter()">
+open my heart ❤️
+</button>
+
+<div class="letter" id="letter">
+
+<p>
+my dearest babeee ❤️<br><br>
+
+happy new year 2027, cintakuuu! 🥹💕<br><br>
+
+aku tidak tahu harus memulai surat ini dari mana,
+karena ada begitu banyak hal
+yang mau aku sampaikan kepadamu.<br><br>
+
+mungkin kata kata tidak akan pernah cukup
+untuk menggambarkan semua perasaanku.<br><br>
+
+tetapi malam ini,
+aku mau mencoba menyampaikan
+sedikit dari apa yang selama ini ada di hatiku.<br><br>
+
+pertama, terima kasih.<br><br>
+
+terima kasih karena telah hadir dalam hidupku.<br><br>
+
+terima kasih untuk setiap senyuman,
+setiap percakapan,
+setiap perhatian kecil,
+dan setiap kenangan yang kita buat bersama.<br><br>
+
+kamu mungkin tidak selalu menyadarinya,
+tetapi kehadiranmu telah memberikan
+banyak kebahagiaan dalam hidupku.<br><br>
+
+ada hari ketika aku merasa lelah,
+ketika pikiranku penuh,
+atau ketika semuanya terasa sulit.<br><br>
+
+namun terkadang,
+hanya dengan berbicara denganmu,
+hariku bisa terasa sedikit lebih ringan.<br><br>
+
+aku menyukai banyak hal tentangmu, babeee.<br><br>
+
+aku suka senyummu.
+aku suka caramu bercerita.
+aku suka ketika kamu tertawa
+karena sesuatu yang lucu.<br><br>
+
+aku juga suka momen sederhana
+ketika kita hanya menjadi diri kita sendiri.<br><br>
+
+aku tahu bahwa aku bukan orang yang sempurna.<br><br>
+
+mungkin terkadang aku melakukan kesalahan.
+mungkin terkadang aku kurang memahami perasaanmu.
+mungkin ada saat ketika kata kataku
+tidak tersampaikan dengan baik.<br><br>
+
+tetapi aku mau terus belajar.<br><br>
+
+belajar untuk lebih sabar.
+belajar untuk mendengarkan.
+belajar untuk memahami
+apa yang membuatmu bahagia
+dan apa yang membuatmu sedih.<br><br>
+
+aku tidak mau kamu merasa
+harus menjadi seseorang yang berbeda
+hanya untuk mendapatkan kasih sayangku.<br><br>
+
+aku mau kamu merasa nyaman
+menjadi dirimu sendiri.<br><br>
+
+dengan semua impianmu,
+ketakutanmu,
+kelebihanmu,
+dan hal kecil yang membuatmu unik.<br><br>
+
+aku mau kamu tahu
+bahwa kebahagiaanmu sangat berarti bagiku.<br><br>
+
+di tahun yang baru ini,
+aku berharap kamu selalu diberikan kesehatan,
+ketenangan,
+keberanian,
+dan kesempatan untuk mengejar impianmu.<br><br>
+
+aku berharap setiap usaha yang kamu lakukan
+membawamu semakin dekat
+kepada kehidupan yang kamu impikan.<br><br>
+
+aku berharap kamu menemukan
+banyak alasan untuk tersenyum,
+bahkan dalam hari yang sederhana.<br><br>
+
+dan jika kamu juga mau,
+aku berharap kita bisa terus membuat
+lebih banyak kenangan indah bersama.<br><br>
+
+aku mau kita tertawa lebih banyak,
+saling memahami lebih dalam,
+dan belajar menghargai
+setiap waktu yang kita miliki bersama.<br><br>
+
+aku tidak tahu semua hal
+yang akan terjadi di masa depan.<br><br>
+
+tetapi hari ini,
+aku merasa sangat bersyukur
+karena bisa mengenal dan mencintaimu.<br><br>
+
+kalau suatu hari nanti
+kamu membaca kembali surat ini,
+aku berharap kamu akan tersenyum
+dan mengingat betapa tulusnya
+perasaan yang mau aku sampaikan.<br><br>
+
+kamu sangat berarti bagiku, babeee.<br><br>
+
+lebih dari yang terkadang
+mampu aku jelaskan dengan kata kata.<br><br>
+
+happy new year 2027, my love! ❤️<br><br>
+
+semoga tahun ini menjadi
+salah satu bab paling indah dalam hidupmu.<br><br>
+
+i love you sooooo much, babeee! 🥹💕<br><br>
+
+forever yours ❤️
+</p>
+
+</div>
+
+<button id="letterNext" onclick="nextPage(8)" hidden>
+one last question 🥹
+</button>
+
+</section>
+
+<!-- page 8 -->
+<section class="page" id="page8">
+
+<h1>one little question, babeee 🥹❤️</h1>
+
+<p>
+babeeee, setelah semua cerita,
+foto, dan kata kata dari hatiku tadi,
+sekarang aku punya satu pertanyaan kecil. 😂💕<br><br>
+
+aku mau kita terus tertawa bersama,
+membuat kenangan baru,
+dan saling mendukung dalam perjalanan hidup kita.<br><br>
+
+aku mau tahun 2027
+menjadi tahun yang penuh
+dengan momen indah untuk kita.<br><br>
+
+jadi, babeee...<br><br>
+
+maukah kamu terus membuat
+kenangan indah bersamaku di tahun 2027?<br><br>
+
+pilih jawabanmu, babeee! 🥹❤️
+</p>
+
+<div id="questionArea">
+<button id="yesBtn" onclick="nextPage(9)">yes ❤️</button>
+<button id="noBtn" type="button">no 😏</button>
+</div>
+
+<p id="tease">choose carefully 😂💕</p>
+
+</section>
+
+<!-- page 9 -->
+<section class="page" id="page9">
+
+<h1>yayyyyy babeeee! 😭❤️</h1>
+
+<h2>happy new year 2027, my love! 🎆</h2>
+
+<div class="gallery">
+<img src="Photos/Photo 14.jpg" alt="our special memory">
+</div>
+
+<p>
+hehehehe babeeee! 😂❤️<br><br>
+
+aku senang sekali kamu sudah sampai
+di halaman terakhir kejutan kecil ini.<br><br>
+
+aku berharap kamu tersenyum
+ketika melihat foto kita
+dan membaca semua kata yang aku tulis.<br><br>
+
+mungkin website ini tidak sempurna.
+mungkin tampilannya sederhana.
+dan mungkin aku bukan orang
+yang paling pandai merangkai kata romantis.<br><br>
+
+tetapi ada satu hal yang mau aku pastikan.<br><br>
+
+semua ini aku buat
+karena kamu sangat berarti bagiku. ❤️<br><br>
+
+aku mau menyambut tahun 2027
+dengan rasa syukur atas semua kenangan
+yang telah kita miliki.<br><br>
+
+aku juga mau menyambutnya
+dengan harapan bahwa akan ada
+lebih banyak kebahagiaan yang menanti kita.<br><br>
+
+semoga kamu selalu sehat.
+semoga impianmu satu per satu terwujud.
+semoga hatimu selalu menemukan ketenangan.
+dan semoga senyummu
+tidak pernah kehilangan alasannya untuk bersinar.<br><br>
+
+jika ada hari yang terasa berat,
+aku berharap kamu selalu ingat
+bahwa kamu adalah seseorang
+yang sangat berharga.<br><br>
+
+terima kasih untuk semua kenangan indah, babeee.<br><br>
+
+terima kasih karena telah menjadi dirimu sendiri.<br><br>
+
+dan terima kasih karena telah menjadi
+bagian yang begitu istimewa dalam hidupku.<br><br>
+
+aku tidak tahu berapa banyak cerita
+yang akan kita tulis di masa depan.<br><br>
+
+tetapi aku berharap
+setiap cerita yang kita buat
+akan menjadi sesuatu yang indah untuk dikenang.<br><br>
+
+happy new year 2027, my beautiful babeee! ❤️<br><br>
+
+i love you more than words can say! 🥹💕<br><br>
+
+forever yours ❤️
+</p>
+
+<button onclick="celebrate()">
+celebrate our love 🎉
+</button>
+
+</section>
+
+<script>
+let currentPage = 1;
+
+function nextPage(number) {
+  if (number !== currentPage + 1) return;
+
+  document.getElementById("page" + currentPage)
+    .classList.remove("active");
+
+  document.getElementById("page" + number)
+    .classList.add("active");
+
+  currentPage = number;
+  window.scrollTo(0, 0);
+
+  if (number === 9) {
+    celebrate();
+  }
+}
+
+function openLetter() {
+  document.getElementById("letter")
+    .classList.add("open");
+
+  document.getElementById("letterNext").hidden = false;
+  document.getElementById("openLetterBtn").hidden = true;
+}
+
+function createHeart() {
+  const heart = document.createElement("div");
+
+  heart.className = "heart";
+  heart.textContent = "❤️";
+  heart.style.left = Math.random() * 100 + "vw";
+  heart.style.fontSize = (15 + Math.random() * 25) + "px";
+
+  document.body.appendChild(heart);
+
+  setTimeout(() => heart.remove(), 6000);
+}
+
+setInterval(createHeart, 800);
+
+// runaway no button
+const noBtn = document.getElementById("noBtn");
+const yesBtn = document.getElementById("yesBtn");
+const area = document.getElementById("questionArea");
+const tease = document.getElementById("tease");
+
+let escapeCount = 0;
+let lastEscape = 0;
+
+function runAway() {
+  if (currentPage !== 8) return;
+
+  const now = Date.now();
+
+  if (now - lastEscape < 120) return;
+  lastEscape = now;
+
+  const maxX = Math.max(
+    0, area.clientWidth - noBtn.offsetWidth
+  );
+
+  const maxY = Math.max(
+    0, area.clientHeight - noBtn.offsetHeight
+  );
+
+  let x, y;
+
+  for (let i = 0; i < 80; i++) {
+    x = Math.random() * maxX;
+    y = Math.random() * maxY;
+
+    const overlap =
+      x < yesBtn.offsetLeft + yesBtn.offsetWidth + 12 &&
+      x + noBtn.offsetWidth + 12 > yesBtn.offsetLeft &&
+      y < yesBtn.offsetTop + yesBtn.offsetHeight + 12 &&
+      y + noBtn.offsetHeight + 12 > yesBtn.offsetTop;
+
+    if (!overlap) break;
+  }
+
+  noBtn.style.left = x + "px";
+  noBtn.style.top = y + "px";
+
+  const messages = [
+    "hehehe! catch me 😂",
+    "nope! try again 😝",
+    "pilih yes aja, babeee ❤️",
+    "aku kabur lagi 😂",
+    "ayo pilih yes, babeee 💕"
+  ];
+
+  tease.textContent =
+    messages[escapeCount % messages.length];
+
+  escapeCount++;
+}
+
+noBtn.addEventListener("mouseenter", runAway);
+
+noBtn.addEventListener("pointerdown", function(e) {
+  e.preventDefault();
+  runAway();
+});
+
+noBtn.addEventListener("focus", runAway);
+noBtn.addEventListener("click", runAway);
+
+area.addEventListener("pointermove", function(e) {
+  if (e.pointerType !== "mouse") return;
+
+  const rect = noBtn.getBoundingClientRect();
+
+  const nearestX = Math.max(
+    rect.left, Math.min(e.clientX, rect.right)
+  );
+
+  const nearestY = Math.max(
+    rect.top, Math.min(e.clientY, rect.bottom)
+  );
+
+  const distance = Math.hypot(
+    e.clientX - nearestX,
+    e.clientY - nearestY
+  );
+
+  if (distance < 45) {
+    runAway();
+  }
+});
+
+function celebrate() {
+  for (let i = 0; i < 100; i++) {
+    setTimeout(() => {
+      const confetti = document.createElement("div");
+
+      confetti.className = "confetti";
+      confetti.style.left = Math.random() * 100 + "vw";
+
+      confetti.style.background =
+        ["#ff4081", "#ffd700", "#00ffff", "#ffffff"][
+          Math.floor(Math.random() * 4)
+        ];
+
+      document.body.appendChild(confetti);
+
+      setTimeout(() => confetti.remove(), 4000);
+    }, i * 25);
+  }
+
+  for (let i = 0; i < 30; i++) {
+    setTimeout(createHeart, i * 100);
+  }
+}
+</script>
+
+</body>
+</html>
